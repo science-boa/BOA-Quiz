@@ -1,0 +1,103 @@
+quiz_id: P002
+video_url: https://www.youtube.com/watch?v=m2P2DdfebiU
+title: 'GCSE Physics: Density and Experimental Methods'
+multiple_choice:
+- question_num: 1
+  text: What is the correct formula for calculating density?
+  A: Density = mass × volume
+  B: Density = mass / volume
+  C: Density = volume / mass
+  D: Density = weight / volume
+  answer: Density = mass / volume
+  points: 1
+  explanation: Density is defined as the mass per unit volume of a substance, represented
+    by the equation ρ = m/V.
+- question_num: 2
+  text: What is the standard SI unit for density?
+  A: grams per cubic centimetre (g/cm³)
+  B: kilograms per cubic centimetre (kg/cm³)
+  C: kilograms per cubic metre (kg/m³)
+  D: grams per cubic metre (g/m³)
+  answer: kilograms per cubic metre (kg/m³)
+  points: 1
+  explanation: The SI unit for mass is the kilogram (kg) and for volume is the cubic
+    metre (m³), making the SI unit for density kg/m³.
+- question_num: 3
+  text: Which piece of equipment is used to find the volume of an irregularly shaped
+    solid?
+  A: A top-pan balance
+  B: A Eureka can
+  C: A thermometer
+  D: A ruler
+  answer: A Eureka can
+  points: 1
+  explanation: A Eureka can (displacement can) allows for the measurement of volume
+    by collecting the water displaced when an object is submerged.
+- question_num: 4
+  text: If a block has a mass of 500 kg and a volume of 0.2 m³, what is its density?
+  A: 2,500 kg/m³
+  B: 100 kg/m³
+  C: 250 kg/m³
+  D: 500 kg/m³
+  answer: 2,500 kg/m³
+  points: 1
+  explanation: Density = mass / volume. 500 / 0.2 = 2,500 kg/m³.
+- question_num: 5
+  text: What is the volume of a cuboid with dimensions 5 cm by 2 cm by 4 cm?
+  A: 11 cm³
+  B: 20 cm³
+  C: 40 cm³
+  D: 80 cm³
+  answer: 40 cm³
+  points: 1
+  explanation: 'The volume of a cuboid is calculated by multiplying length × width
+    × height: 5 × 2 × 4 = 40 cm³.'
+- question_num: 6
+  text: What does the Greek letter 'rho' (ρ) represent in physics?
+  A: Pressure
+  B: Density
+  C: Resistance
+  D: Volume
+  answer: Density
+  points: 1
+  explanation: The Greek letter rho (ρ) is the standard symbol used in physics equations
+    to denote density.
+- question_num: 7
+  text: What is the purpose of taking multiple measurements in an experiment?
+  A: To make the experiment take longer
+  B: To identify anomalies and calculate a mean
+  C: To increase the mass of the object
+  D: To change the volume of the object
+  answer: To identify anomalies and calculate a mean
+  points: 1
+  explanation: Repeating measurements allows for the identification of anomalous results
+    and the calculation of a mean, which improves the reliability of the data.
+- question_num: 8
+  text: If an object is submerged in a full Eureka can, what volume of water is displaced?
+  A: A volume equal to the mass of the object
+  B: A volume equal to the volume of the object
+  C: A volume equal to half the volume of the object
+  D: No water is displaced
+  answer: A volume equal to the volume of the object
+  points: 1
+  explanation: Archimedes' principle states that the volume of water displaced by
+    a fully submerged object is equal to the volume of the object itself.
+long_answer:
+  question_num: 1
+  text: Describe how you would experimentally determine the density of an irregularly
+    shaped solid object and a liquid. Include the equipment used and the steps taken
+    to ensure your results are accurate.
+  points: 6
+  rubric: 'Level 1 (1-2 marks): Basic identification of equipment (e.g., balance,
+    measuring cylinder) with limited or no procedural steps. Level 2 (3-4 marks):
+    Clear description of the methods for both solid and liquid. Some mention of accuracy
+    (e.g., repeating measurements). Level 3 (5-6 marks): Detailed, logical, and sequential
+    description of both methods. Includes specific techniques for accuracy such as
+    using a Eureka can for displacement, zeroing the balance for the liquid, and calculating
+    a mean from repeated readings. Indicative Content: - Solid: Measure mass using
+    a balance. Use a Eureka can filled to the outlet; submerge the object and collect
+    displaced water in a measuring cylinder. The volume of water equals the object''s
+    volume. - Liquid: Measure mass of empty cylinder, add liquid, measure mass again
+    (or zero balance), record volume. - Calculation: Use density = mass / volume.
+    - Accuracy: Repeat measurements to calculate a mean and identify anomalies; read
+    meniscus at eye level.'

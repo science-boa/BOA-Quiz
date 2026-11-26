@@ -1,0 +1,132 @@
+quiz_id: P001
+video_url: https://www.youtube.com/watch?v=JGwcDCeYRYo
+title: 'GCSE Physics: Energy Stores and Transfers Assessment'
+multiple_choice:
+- question_num: 1
+  text: Which energy store is associated with the movement of an object?
+  A: Thermal energy
+  B: Gravitational potential energy
+  C: Kinetic energy
+  D: Chemical energy
+  answer: Kinetic energy
+  points: 1
+  explanation: Kinetic energy is defined as the energy an object possesses due to
+    its motion.
+- question_num: 2
+  text: Where is chemical energy stored?
+  A: In the nucleus of an atom
+  B: In chemical bonds
+  C: In the motion of particles
+  D: In a gravitational field
+  answer: In chemical bonds
+  points: 1
+  explanation: Chemical energy is stored within the bonds between atoms in substances
+    like fuels, food, and batteries.
+- question_num: 3
+  text: What is the definition of a 'system' in physics?
+  A: A group of objects under consideration
+  B: A machine that uses electricity
+  C: The entire universe
+  D: A closed container
+  answer: A group of objects under consideration
+  points: 1
+  explanation: A system is defined as an object or group of objects that we choose
+    to study when analyzing energy transfers.
+- question_num: 4
+  text: What characterizes a closed system?
+  A: It can exchange matter with the surroundings
+  B: It can exchange energy with the surroundings
+  C: Neither matter nor energy can enter or leave
+  D: It is always at a constant temperature
+  answer: Neither matter nor energy can enter or leave
+  points: 1
+  explanation: A closed system is isolated from its surroundings, meaning there is
+    no net change in the total energy of the system.
+- question_num: 5
+  text: Which of the following is a method of energy transfer?
+  A: Kinetic
+  B: Heating
+  C: Elastic
+  D: Nuclear
+  answer: Heating
+  points: 1
+  explanation: Heating, mechanical work, electrical work, and radiation are the four
+    pathways by which energy is transferred between stores.
+- question_num: 6
+  text: What is another term for 'energy transferred'?
+  A: Power
+  B: Work done
+  C: Force
+  D: Efficiency
+  answer: Work done
+  points: 1
+  explanation: Work done is the scientific term used to describe the amount of energy
+    transferred when a force moves an object or when current flows.
+- question_num: 7
+  text: When a train brakes, energy is transferred from the kinetic store of the wheels
+    to which store?
+  A: Chemical store of the brakes
+  B: Gravitational potential store of the train
+  C: Thermal store of the surroundings
+  D: Elastic store of the tracks
+  answer: Thermal store of the surroundings
+  points: 1
+  explanation: Friction between the brakes and wheels does work, transferring kinetic
+    energy into the thermal energy store of the surroundings.
+- question_num: 8
+  text: How is energy transferred when you plug an appliance into a socket?
+  A: Mechanically
+  B: Electrically
+  C: By radiation
+  D: By heating
+  answer: Electrically
+  points: 1
+  explanation: Electrical transfer occurs when a current flows through a circuit,
+    moving energy from the source to the appliance.
+- question_num: 9
+  text: What type of energy is held in a stretched spring?
+  A: Gravitational potential energy
+  B: Chemical energy
+  C: Elastic potential energy
+  D: Kinetic energy
+  answer: Elastic potential energy
+  points: 1
+  explanation: Elastic potential energy is the energy stored in an object that has
+    been stretched or compressed.
+- question_num: 10
+  text: What happens to the total energy in a closed system?
+  A: It increases
+  B: It decreases
+  C: It remains constant
+  D: It is converted to matter
+  answer: It remains constant
+  points: 1
+  explanation: Because a closed system cannot exchange energy with the outside world,
+    the total energy within the system remains constant.
+- question_num: 11
+  text: What is the primary energy transfer when kicking a ball?
+  A: Chemical to kinetic
+  B: Thermal to chemical
+  C: Gravitational to elastic
+  D: Nuclear to thermal
+  answer: Chemical to kinetic
+  points: 1
+  explanation: The chemical energy in the muscles of the leg is transferred mechanically
+    to the kinetic energy store of the ball.
+long_answer:
+  question_num: 1
+  text: Explain the energy transfers that occur when a kettle is used to boil water.
+    In your answer, refer to the energy stores involved, the method of transfer, and
+    the concept of a system.
+  points: 6
+  rubric: 'Level 1 (1-2 marks): Identifies that energy is transferred to the water.
+    Mentions heat or electricity in a simple way. Level 2 (3-4 marks): Describes the
+    transfer from the electrical supply to the heating element and then to the water.
+    Mentions thermal energy stores. Level 3 (5-6 marks): Provides a logical, sequential
+    explanation: The kettle and water form a system. Electrical work is done as current
+    flows from the socket to the heating element. This increases the thermal energy
+    store of the element. Energy is then transferred by heating from the element to
+    the water, increasing the water''s thermal energy store. Indicative Content: -
+    System definition (kettle and water). - Electrical work done by the current. -
+    Energy transfer to the heating element''s thermal store. - Energy transfer by
+    heating to the water''s thermal store.'
