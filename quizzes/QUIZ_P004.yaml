@@ -1,0 +1,156 @@
+quiz_id: P004
+video_url: https://www.youtube.com/watch?v=BbizKa6eywo
+title: 'GCSE Physics: Electricity and Circuit Components Assessment'
+multiple_choice:
+- question_num: 1
+  text: Which equation correctly represents Ohm's Law?
+  A: V = I / R
+  B: V = I * R
+  C: I = V * R
+  D: R = I / V
+  answer: V = I * R
+  points: 1
+  explanation: Ohm's Law states that potential difference (V) is equal to the product
+    of current (I) and resistance (R).
+- question_num: 2
+  text: A circuit has a current of 4 A and a resistance of 2 ohms. What is the potential
+    difference?
+  A: 2 V
+  B: 6 V
+  C: 8 V
+  D: 0.5 V
+  answer: 8 V
+  points: 1
+  explanation: Using V = I * R, we calculate 4 A * 2 ohms = 8 V.
+- question_num: 3
+  text: If a battery provides 24 V and the current is 8 A, what is the resistance?
+  A: 3 ohms
+  B: 192 ohms
+  C: 0.33 ohms
+  D: 16 ohms
+  answer: 3 ohms
+  points: 1
+  explanation: Rearranging V = I * R to R = V / I gives 24 V / 8 A = 3 ohms.
+- question_num: 4
+  text: What is the relationship between current and potential difference for a fixed
+    resistor at a constant temperature?
+  A: Inversely proportional
+  B: Directly proportional
+  C: Exponential
+  D: Unrelated
+  answer: Directly proportional
+  points: 1
+  explanation: For an ohmic conductor at constant temperature, current is directly
+    proportional to potential difference, resulting in a straight-line graph through
+    the origin.
+- question_num: 5
+  text: What happens to the resistance of a wire if its temperature increases?
+  A: It decreases
+  B: It stays the same
+  C: It increases
+  D: It becomes zero
+  answer: It increases
+  points: 1
+  explanation: As temperature increases, the ions in the metal lattice vibrate more,
+    causing more frequent collisions with electrons, which increases resistance.
+- question_num: 6
+  text: Why does the I-V graph for a filament lamp curve?
+  A: The resistance increases as the filament heats up
+  B: The current is constant
+  C: The voltage is constant
+  D: The lamp is a diode
+  answer: The resistance increases as the filament heats up
+  points: 1
+  explanation: As the filament gets hotter, its resistance increases, which causes
+    the current to increase at a slower rate than the potential difference, creating
+    a curve.
+- question_num: 7
+  text: How does a diode behave in a circuit?
+  A: It allows current to flow in both directions
+  B: It has very low resistance in the reverse direction
+  C: It only allows current to flow in one direction
+  D: It acts as a resistor with constant resistance
+  answer: It only allows current to flow in one direction
+  points: 1
+  explanation: Diodes have very high resistance in the reverse direction, effectively
+    blocking current flow, and low resistance in the forward direction.
+- question_num: 8
+  text: What does the negative region of an I-V graph represent?
+  A: A broken circuit
+  B: Reversed battery connections
+  C: A decrease in temperature
+  D: A change in resistance
+  answer: Reversed battery connections
+  points: 1
+  explanation: Reversing the connections causes both potential difference and current
+    to take negative values, plotting in the third quadrant of the graph.
+- question_num: 9
+  text: Which component would produce the steepest gradient on an I-V graph?
+  A: A 10-ohm resistor
+  B: A 20-ohm resistor
+  C: A 5-ohm resistor
+  D: A 100-ohm resistor
+  answer: A 5-ohm resistor
+  points: 1
+  explanation: The gradient of an I-V graph is 1/R. Therefore, the smallest resistance
+    value (5 ohms) produces the steepest gradient.
+- question_num: 10
+  text: What is the unit of resistance?
+  A: Amps
+  B: Volts
+  C: Ohms
+  D: Watts
+  answer: Ohms
+  points: 1
+  explanation: Resistance is measured in ohms (Ω).
+- question_num: 11
+  text: If a resistor has a resistance of 10 ohms and a current of 2 A flows through
+    it, what is the potential difference?
+  A: 5 V
+  B: 12 V
+  C: 20 V
+  D: 8 V
+  answer: 20 V
+  points: 1
+  explanation: V = I * R = 2 A * 10 ohms = 20 V.
+- question_num: 12
+  text: Which of these is an ohmic conductor?
+  A: Filament lamp
+  B: Diode
+  C: Fixed resistor
+  D: Transistor
+  answer: Fixed resistor
+  points: 1
+  explanation: A fixed resistor maintains a constant resistance at a constant temperature,
+    obeying Ohm's Law.
+- question_num: 13
+  text: What is the primary reason real-world I-V graphs for wires deviate from straight
+    lines?
+  A: The wires are too long
+  B: The current causes heating, changing resistance
+  C: The battery voltage is too low
+  D: The wires are made of plastic
+  answer: The current causes heating, changing resistance
+  points: 1
+  explanation: Sustained current causes heating, which increases resistance, causing
+    the graph to deviate from the linear relationship.
+long_answer:
+  question_num: 1
+  text: Compare the I-V characteristics of a fixed resistor and a filament lamp. Explain
+    why their graphs differ in shape, referencing the effect of temperature on resistance.
+  points: 6
+  rubric: 'Level 1 (1-2 marks): Identifies that the resistor is a straight line and
+    the lamp is a curve. Mentions temperature briefly.
+
+    Level 2 (3-4 marks): Describes the linear relationship for the resistor and the
+    non-linear relationship for the lamp. Explains that the lamp heats up, but lacks
+    detail on the link between heat and resistance.
+
+    Level 3 (5-6 marks): Provides a detailed explanation: The resistor shows a linear
+    relationship (constant resistance) because it obeys Ohm''s Law. The filament lamp
+    shows a curve because as current increases, the filament temperature rises. This
+    increased temperature causes metal ions to vibrate more, increasing resistance
+    and causing the current to increase at a slower rate than the potential difference.
+    Indicative Content: Fixed resistor = straight line (constant resistance); Filament
+    lamp = curve (changing resistance); Temperature rise increases resistance; Increased
+    ion vibration leads to more electron collisions.'
