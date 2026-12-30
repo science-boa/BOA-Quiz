@@ -1,0 +1,129 @@
+quiz_id: P003
+video_url: https://www.youtube.com/watch?v=enuNdK426Wo
+title: 'GCSE Physics: Electric Circuits and Current Assessment'
+multiple_choice:
+- question_num: 1
+  text: What is the definition of electric current?
+  A: The amount of energy transferred by a component
+  B: The rate of flow of electric charge
+  C: The opposition to the flow of electrons
+  D: The potential difference across a conductor
+  answer: The rate of flow of electric charge
+  points: 1
+  explanation: Current is defined as the quantity of charge passing a point in a circuit
+    per unit of time, measured in Amperes.
+- question_num: 2
+  text: Which instrument is used to measure current and how must it be connected?
+  A: Voltmeter, connected in parallel
+  B: Ammeter, connected in parallel
+  C: Ammeter, connected in series
+  D: Voltmeter, connected in series
+  answer: Ammeter, connected in series
+  points: 1
+  explanation: An ammeter measures the flow of charge and must be placed in the path
+    of the current (series) to measure the total flow through that branch.
+- question_num: 3
+  text: What is the SI unit for electric current?
+  A: Coulombs (C)
+  B: Volts (V)
+  C: Amperes (A)
+  D: Ohms (Ω)
+  answer: Amperes (A)
+  points: 1
+  explanation: The Ampere (or Amp) is the standard SI unit for electric current, representing
+    one coulomb of charge per second.
+- question_num: 4
+  text: What two conditions are necessary for current to flow in a circuit?
+  A: A resistor and a switch
+  B: A source of potential difference and a complete circuit
+  C: A battery and a voltmeter
+  D: A high resistance and a closed switch
+  answer: A source of potential difference and a complete circuit
+  points: 1
+  explanation: Potential difference provides the 'driving pressure' to push electrons,
+    and a complete circuit ensures there are no breaks in the path.
+- question_num: 5
+  text: In a series circuit, how does the current compare at different points?
+  A: It is the same at all points
+  B: It is higher near the positive terminal
+  C: It splits at every component
+  D: It decreases as it passes through components
+  answer: It is the same at all points
+  points: 1
+  explanation: In a series circuit, there is only one path for the electrons to follow,
+    so the rate of flow is uniform throughout the loop.
+- question_num: 6
+  text: How does current behave in a parallel circuit?
+  A: It is the same in every branch
+  B: It is the sum of the currents in all branches
+  C: It is zero in all branches
+  D: It is higher in the branch with the most resistance
+  answer: It is the sum of the currents in all branches
+  points: 1
+  explanation: In parallel circuits, the total current from the source splits into
+    the different branches and recombines, meaning the total current equals the sum
+    of branch currents.
+- question_num: 7
+  text: If a current of 2A flows for 30 seconds, what is the total charge transferred?
+  A: 15 Coulombs
+  B: 60 Coulombs
+  C: 28 Coulombs
+  D: 32 Coulombs
+  answer: 60 Coulombs
+  points: 1
+  explanation: Using Q = I * t, we calculate 2A * 30s = 60C.
+- question_num: 8
+  text: If three ammeters are placed in a series circuit, what will their readings
+    show?
+  A: A1 > A2 > A3
+  B: A1 < A2 < A3
+  C: A1 = A2 = A3
+  D: A1 + A2 = A3
+  answer: A1 = A2 = A3
+  points: 1
+  explanation: Because current is uniform in a series circuit, all ammeters placed
+    in the loop will display the same value.
+- question_num: 9
+  text: What happens to the current when it reaches a junction in a parallel circuit?
+  A: It stops
+  B: It increases
+  C: It splits
+  D: It remains constant
+  answer: It splits
+  points: 1
+  explanation: At a junction in a parallel circuit, the total current divides into
+    the available branches based on the resistance of those branches.
+- question_num: 10
+  text: If a circuit has a total current of 2A and one branch has 0.8A, what is the
+    current in the other branch?
+  A: 2.8A
+  B: 1.2A
+  C: 0.8A
+  D: 2.0A
+  answer: 1.2A
+  points: 1
+  explanation: In a parallel circuit, the total current equals the sum of the branches.
+    2A - 0.8A = 1.2A.
+long_answer:
+  question_num: 1
+  text: Compare the behavior of current in series and parallel circuits. Explain why
+    ammeters are connected in series and how the current distribution differs between
+    these two circuit types.
+  points: 6
+  rubric: 'Level 1 (1-2 marks): Identifies that series and parallel circuits are different.
+    Mentions that ammeters measure current.
+
+    Level 2 (3-4 marks): Describes that current is the same in series but splits in
+    parallel. Explains that ammeters must be in series to measure the flow through
+    a component.
+
+    Level 3 (5-6 marks): Provides a detailed comparison: states current is uniform
+    in series (A1=A2=A3) because there is only one path, and explains that in parallel,
+    current splits at junctions (total current = sum of branches). Correctly justifies
+    the series connection of ammeters as necessary to ensure all charge passes through
+    the device to be measured.
+
+    Indicative Content: - Current is the rate of flow of charge. - Ammeters must be
+    in series to measure the flow of electrons through a specific path. - In series,
+    current is identical at all points. - In parallel, current splits at junctions.
+    - Total current in parallel is the sum of branch currents.'
