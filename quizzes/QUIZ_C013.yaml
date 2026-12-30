@@ -1,0 +1,135 @@
+quiz_id: C013
+video_url: https://www.youtube.com/watch?v=h24UmH38_LI
+title: 'GCSE Chemistry: Covalent Bonding and Molecular Structures'
+multiple_choice:
+- question_num: 1
+  text: Why do noble gases exist naturally as single atoms?
+  A: They have high electronegativity.
+  B: They have full outer electron shells.
+  C: They are too heavy to bond.
+  D: They are found only in the upper atmosphere.
+  answer: They have full outer electron shells.
+  points: 1
+  explanation: Noble gases have stable, full outer electron shells, meaning they do
+    not need to gain, lose, or share electrons to achieve stability.
+- question_num: 2
+  text: What type of bonding occurs when non-metal atoms combine with other non-metal
+    atoms?
+  A: Ionic bonding
+  B: Metallic bonding
+  C: Covalent bonding
+  D: Hydrogen bonding
+  answer: Covalent bonding
+  points: 1
+  explanation: Covalent bonding involves the sharing of electrons between non-metal
+    atoms to achieve stable outer shells.
+- question_num: 3
+  text: What is represented by a straight line in a displayed formula?
+  A: An ionic bond
+  B: A covalent bond
+  C: An intermolecular force
+  D: A metallic bond
+  answer: A covalent bond
+  points: 1
+  explanation: In structural formulas, a single straight line represents a shared
+    pair of electrons, which constitutes a single covalent bond.
+- question_num: 4
+  text: Which of the following is a property of small covalent molecules?
+  A: High melting points
+  B: Conduct electricity when solid
+  C: Low boiling points
+  D: Form giant lattices
+  answer: Low boiling points
+  points: 1
+  explanation: Small covalent molecules have weak intermolecular forces between them,
+    which require little energy to overcome, resulting in low boiling points.
+- question_num: 5
+  text: Why do giant covalent structures have very high melting points?
+  A: They have strong intermolecular forces.
+  B: They contain ionic bonds.
+  C: Strong covalent bonds must be broken throughout the structure.
+  D: They are held together by metallic bonding.
+  answer: Strong covalent bonds must be broken throughout the structure.
+  points: 1
+  explanation: In giant covalent structures, the atoms are linked by a network of
+    strong covalent bonds that must be broken to melt the substance.
+- question_num: 6
+  text: How many covalent bonds does each carbon atom form in diamond?
+  A: One
+  B: Two
+  C: Three
+  D: Four
+  answer: Four
+  points: 1
+  explanation: In diamond, each carbon atom is covalently bonded to four other carbon
+    atoms in a rigid, repeating tetrahedral network.
+- question_num: 7
+  text: Which of these is an example of a giant covalent structure?
+  A: Water
+  B: Carbon dioxide
+  C: Silicon dioxide
+  D: Methanol
+  answer: Silicon dioxide
+  points: 1
+  explanation: Silicon dioxide (silica) forms a giant covalent lattice similar to
+    diamond, whereas water, carbon dioxide, and methanol are small covalent molecules.
+- question_num: 8
+  text: What do dot-and-cross diagrams show?
+  A: All electrons in the atom
+  B: Only outer electrons
+  C: The nucleus of the atom
+  D: The total mass of the molecule
+  answer: Only outer electrons
+  points: 1
+  explanation: Dot-and-cross diagrams are used to illustrate the arrangement of valence
+    (outer shell) electrons involved in bonding.
+- question_num: 9
+  text: What is a fullerene?
+  A: A type of ionic salt
+  B: A small covalent molecule made of carbon
+  C: A metal alloy
+  D: A giant covalent lattice
+  answer: A small covalent molecule made of carbon
+  points: 1
+  explanation: Fullerenes, such as C70 or buckminsterfullerene, are allotropes of
+    carbon consisting of molecules with a specific number of carbon atoms.
+- question_num: 10
+  text: Why do small covalent molecules not conduct electricity?
+  A: They contain no charged particles or free electrons.
+  B: They are too heavy.
+  C: They are always gases.
+  D: They have high density.
+  answer: They contain no charged particles or free electrons.
+  points: 1
+  explanation: Covalent molecules are electrically neutral and do not contain delocalized
+    electrons or ions, meaning they cannot carry an electric current.
+- question_num: 11
+  text: What happens when non-metal atoms form a covalent bond?
+  A: They swap electrons.
+  B: They overlap orbitals to share electrons.
+  C: They lose electrons to the other atom.
+  D: They become ions.
+  answer: They overlap orbitals to share electrons.
+  points: 1
+  explanation: Covalent bonding occurs through the overlapping of atomic orbitals,
+    allowing atoms to share pairs of electrons.
+long_answer:
+  question_num: 1
+  text: Compare the structures and properties of small covalent molecules (like water)
+    and giant covalent structures (like diamond). Explain why their melting points
+    differ significantly.
+  points: 6
+  rubric: "Level 1 (1-2 marks): Identifies that small molecules have low melting points\
+    \ and giant structures have high melting points. Mentions covalent bonds.\nLevel\
+    \ 2 (3-4 marks): Describes that small molecules have weak intermolecular forces\
+    \ while giant structures have a network of strong covalent bonds. Explains that\
+    \ energy is needed to overcome these forces.\nLevel 3 (5-6 marks): Provides a\
+    \ detailed comparison. Explains that in small molecules, heating only overcomes\
+    \ weak intermolecular forces, not the strong covalent bonds within the molecule.\
+    \ In giant structures, heating must break the strong covalent bonds throughout\
+    \ the entire lattice, requiring significantly more energy. Uses clear, scientific\
+    \ terminology.\nIndicative Content: \n- Small molecules: weak intermolecular forces,\
+    \ low melting/boiling points, covalent bonds within molecules remain intact.\n\
+    - Giant structures: repeating lattice, strong covalent bonds throughout, very\
+    \ high melting/boiling points.\n- Comparison: Energy required to break intermolecular\
+    \ forces vs. energy required to break covalent bonds."
